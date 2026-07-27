@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="posGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <!-- Background Rounded Square -->
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#posGrad)" filter="url(#shadow)"/>
+  <!-- POS Terminal & Glowing Check -->
+  <path d="M18 20 h28 v22 a4 4 0 0 1 -4 4 h-20 a4 4 0 0 1 -4 -4 z" fill="#ffffff" fill-opacity="0.95"/>
+  <rect x="22" y="24" width="20" height="8" rx="2" fill="#064e3b" fill-opacity="0.85"/>
+  <!-- Receipt sliding out -->
+  <path d="M24 14 h16 v6 h-16 z" fill="#e2e8f0"/>
+  <circle cx="26" cy="38" r="2.5" fill="#10b981"/>
+  <circle cx="32" cy="38" r="2.5" fill="#10b981"/>
+  <circle cx="38" cy="38" r="2.5" fill="#10b981"/>
+</svg>
